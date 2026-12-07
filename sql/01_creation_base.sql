@@ -7,7 +7,8 @@
    À exécuter une seule fois pour créer la table architecture semblable à l'architecture médaillon.
    ===================================================================== */
 
-IF DB_ID(N'BankDW') IS NULL
+IF DB_ID(N'BankDW') IS NULL /* Le N est  préfixe Unicode de T-SQL 
+      qui indique que la chaîne est de type NVARCHAR (Unicode) plutôt que VARCHAR*/
     CREATE DATABASE BankDW;
 GO
 
