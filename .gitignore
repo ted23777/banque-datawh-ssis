@@ -1,0 +1,11 @@
+# Données sources : non versionnées, lien de téléchargement dans le README
+data/
+*.asc
+
+# Fichiers générés par Visual Studio et SSIS
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.database
