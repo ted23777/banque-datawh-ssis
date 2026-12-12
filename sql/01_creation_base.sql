@@ -15,11 +15,13 @@ GO
 USE BankDW;
 GO
 
-IF SCHEMA_ID(N'stg') IS NULL EXEC (N'CREATE SCHEMA stg');
-IF SCHEMA_ID(N'dw')  IS NULL EXEC (N'CREATE SCHEMA dw');
-IF SCHEMA_ID(N'mart') IS NULL EXEC (N'CREATE SCHEMA mart');
+IF SCHEMA_ID('stg')  IS NULL EXEC('CREATE SCHEMA stg');
+IF SCHEMA_ID('dw')   IS NULL EXEC('CREATE SCHEMA dw');
+IF SCHEMA_ID('mart') IS NULL EXEC('CREATE SCHEMA mart');
+IF SCHEMA_ID('etl')  IS NULL EXEC('CREATE SCHEMA etl'); 
+
 GO
 
--- Vérification : doit renvoyer stg, dw et mart
+-- Vérification : doit renvoyer stg, dw, mart et etl
 SELECT name FROM sys.schemas WHERE name IN (N'stg', N'dw', N'mart');
 GO

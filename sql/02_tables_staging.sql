@@ -96,7 +96,7 @@ CREATE TABLE stg.[order] (
     DateChargement DATETIME2(0) NOT NULL DEFAULT SYSDATETIME()
 );
 
--- trans.asc : 1 056 320 transactions (le gros fichier, 68 Mo)
+-- trans.asc : 1 056 320 transactions 
 CREATE TABLE stg.trans (
     trans_id       VARCHAR(20),
     account_id     VARCHAR(20),
@@ -112,6 +112,6 @@ CREATE TABLE stg.trans (
 );
 GO
 
--- Vérification : doit lister 8 tables
+-- POUR Vérification doit lister 8 tables
 SELECT name FROM sys.tables WHERE SCHEMA_NAME(schema_id) = N'stg' ORDER BY name;
 GO
