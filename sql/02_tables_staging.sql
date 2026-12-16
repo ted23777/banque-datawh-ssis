@@ -6,8 +6,9 @@
    donc jamais échouer le chargement. Les conversions (dates, nombres) et
    les contrôles de qualité se font ensuite, dans le package SSIS qui
    alimente l'entrepôt (schéma dw).
-   La colonne DateChargement est remplie automatiquement (valeur par
-   défaut) et n'est pas à mapper dans SSIS.
+   La colonne DateChargement est remplie automatiquement à l'insertion(valeur par
+   défaut) et n'est pas à mapper dans SSIS : pourquoi je l'ajoute pour le logging et avoir un suivi 
+   des insertions des données pour un audit plus tard en cas de soucis.
    ===================================================================== */
 
 USE BankDW;
